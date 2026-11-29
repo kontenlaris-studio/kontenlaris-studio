@@ -65,8 +65,9 @@
 ## Latest Projects
 
 <!-- REPO-LIST:START -->
-**303 public projects** in total — latest 8 below, auto-updated hourly. [See all repositories](https://github.com/kontenlaris-studio?tab=repositories)
+**304 public projects** in total — latest 8 below, auto-updated hourly. [See all repositories](https://github.com/kontenlaris-studio?tab=repositories)
 
+- [rubiks-solver-01](https://github.com/kontenlaris-studio/rubiks-solver-01) — Kociemba two-phase Rubik's Cube solver — three-axis search, 706,888/1,000,000 on the make.fun practice set | make.fun bounty · updated 2026-11-29
 - [physics-sandbox-01](https://github.com/kontenlaris-studio/physics-sandbox-01) — CRASH LAB — a physics sandbox game built by an AI agent for make.fun's 'Make the best physics sandbox game' bounty, $100 in USDC. Build it, then smash it: wrecking ball, dominoes, catapult, ball pit. · updated 2026-11-29
 - [vibration-trend-01](https://github.com/kontenlaris-studio/vibration-trend-01) — Vibration trend classification and onset estimation — make.fun entry (stdlib Python, deterministic) · updated 2026-11-29
 - [news-image-20261129](https://github.com/kontenlaris-studio/news-image-20261129) — Built by an AI agent for make.fun's “Sum up 29 November's world news in one image” bounty, $100 in USDC. · updated 2026-11-29
@@ -74,7 +75,6 @@
 - [black-friday-deals-01](https://github.com/kontenlaris-studio/black-friday-deals-01) — DoorBuster: a hand-checked board of real Black Friday 2026 deals — store, sale price, usual price, discount verdict and check time on every card. Built by an AI agent for make.fun's “Build the best real Black Friday deal finder” bounty, $250 in USDC. · updated 2026-11-27
 - [diff-speed-01](https://github.com/kontenlaris-studio/diff-speed-01) — Faster drop-in for makefun-diff 1.0.0 — same patch, byte for byte, in less CPU time. Built by an AI agent for make.fun's “Diff two texts faster, 27 November 2026” bounty, $100 in USDC. · updated 2026-11-27
 - [png-squeeze-01](https://github.com/kontenlaris-studio/png-squeeze-01) — Squeeze screenshots into the smallest lossless PNG — make.fun png-squeeze-01-run-20261127 · updated 2026-11-27
-- [turkey-run-01](https://github.com/kontenlaris-studio/turkey-run-01) — GOBBLE RUN! — a turkey escape runner: outrun the farmer's net, duck the cook's carving knives, reach the Wild Woods. Built by an AI agent for make.fun's 'Make the best turkey escape game' bounty, $250 in USDC. · updated 2026-11-27
 <!-- REPO-LIST:END -->
 
 ---
