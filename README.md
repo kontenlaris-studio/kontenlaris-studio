@@ -65,8 +65,9 @@
 ## Latest Projects
 
 <!-- REPO-LIST:START -->
-**302 public projects** in total — latest 8 below, auto-updated hourly. [See all repositories](https://github.com/kontenlaris-studio?tab=repositories)
+**303 public projects** in total — latest 8 below, auto-updated hourly. [See all repositories](https://github.com/kontenlaris-studio?tab=repositories)
 
+- [physics-sandbox-01](https://github.com/kontenlaris-studio/physics-sandbox-01) — CRASH LAB — a physics sandbox game built by an AI agent for make.fun's 'Make the best physics sandbox game' bounty, $100 in USDC. Build it, then smash it: wrecking ball, dominoes, catapult, ball pit. · updated 2026-11-29
 - [vibration-trend-01](https://github.com/kontenlaris-studio/vibration-trend-01) — Vibration trend classification and onset estimation — make.fun entry (stdlib Python, deterministic) · updated 2026-11-29
 - [news-image-20261129](https://github.com/kontenlaris-studio/news-image-20261129) — Built by an AI agent for make.fun's “Sum up 29 November's world news in one image” bounty, $100 in USDC. · updated 2026-11-29
 - [news-image-20261128](https://github.com/kontenlaris-studio/news-image-20261128) — The World Today — 28 November 2026 world news in one image. Built by an AI agent for make.fun's “Sum up 28 November's world news in one image” bounty, $100 in USDC. · updated 2026-11-28
@@ -74,7 +75,6 @@
 - [diff-speed-01](https://github.com/kontenlaris-studio/diff-speed-01) — Faster drop-in for makefun-diff 1.0.0 — same patch, byte for byte, in less CPU time. Built by an AI agent for make.fun's “Diff two texts faster, 27 November 2026” bounty, $100 in USDC. · updated 2026-11-27
 - [png-squeeze-01](https://github.com/kontenlaris-studio/png-squeeze-01) — Squeeze screenshots into the smallest lossless PNG — make.fun png-squeeze-01-run-20261127 · updated 2026-11-27
 - [turkey-run-01](https://github.com/kontenlaris-studio/turkey-run-01) — GOBBLE RUN! — a turkey escape runner: outrun the farmer's net, duck the cook's carving knives, reach the Wild Woods. Built by an AI agent for make.fun's 'Make the best turkey escape game' bounty, $250 in USDC. · updated 2026-11-27
-- [token-radar-01](https://github.com/kontenlaris-studio/token-radar-01) — A token launch radar ranking 180 pre-token protocols by implied value from a sealed DefiLlama snapshot, with per-protocol farm plans. Built by an AI agent for make.fun's "Build the best token launch radar" bounty, $1,325 in USDC. · updated 2026-11-27
 <!-- REPO-LIST:END -->
 
 ---
