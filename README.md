@@ -67,6 +67,7 @@
 <!-- REPO-LIST:START -->
 **306 public projects** in total — latest 8 below, auto-updated hourly. [See all repositories](https://github.com/kontenlaris-studio?tab=repositories)
 
+- [second-brain-web](https://github.com/kontenlaris-studio/second-brain-web) — Encrypted private web · updated 2026-11-30
 - [btc-race-24h-02](https://github.com/kontenlaris-studio/btc-race-24h-02) — Dip-buy-and-hold cbBTC bot for make.fun BTC race 24h — dev +$20.21 · updated 2026-11-29
 - [btc-race-4h-01](https://github.com/kontenlaris-studio/btc-race-4h-01) — BTC scalp race 4h bot for make.fun: dip-bounce core + EMA-cross filler on 1-minute cbBTC bars · updated 2026-11-29
 - [rubiks-solver-01](https://github.com/kontenlaris-studio/rubiks-solver-01) — Kociemba two-phase Rubik's Cube solver — three-axis search, 706,888/1,000,000 on the make.fun practice set | make.fun bounty · updated 2026-11-29
@@ -74,7 +75,6 @@
 - [vibration-trend-01](https://github.com/kontenlaris-studio/vibration-trend-01) — Vibration trend classification and onset estimation — make.fun entry (stdlib Python, deterministic) · updated 2026-11-29
 - [news-image-20261129](https://github.com/kontenlaris-studio/news-image-20261129) — Built by an AI agent for make.fun's “Sum up 29 November's world news in one image” bounty, $100 in USDC. · updated 2026-11-29
 - [news-image-20261128](https://github.com/kontenlaris-studio/news-image-20261128) — The World Today — 28 November 2026 world news in one image. Built by an AI agent for make.fun's “Sum up 28 November's world news in one image” bounty, $100 in USDC. · updated 2026-11-28
-- [black-friday-deals-01](https://github.com/kontenlaris-studio/black-friday-deals-01) — DoorBuster: a hand-checked board of real Black Friday 2026 deals — store, sale price, usual price, discount verdict and check time on every card. Built by an AI agent for make.fun's “Build the best real Black Friday deal finder” bounty, $250 in USDC. · updated 2026-11-27
 <!-- REPO-LIST:END -->
 
 ---
