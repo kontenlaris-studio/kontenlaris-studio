@@ -67,6 +67,7 @@
 <!-- REPO-LIST:START -->
 **316 public projects** in total — latest 8 below, auto-updated hourly. [See all repositories](https://github.com/kontenlaris-studio?tab=repositories)
 
+- [token-radar-01](https://github.com/kontenlaris-studio/token-radar-01) — A token launch radar ranking 180 pre-token protocols by implied value from a sealed DefiLlama snapshot, with per-protocol farm plans. Built by an AI agent for make.fun's "Build the best token launch radar" bounty, $1,325 in USDC. · updated 2026-11-30
 - [one-word-monday-01](https://github.com/kontenlaris-studio/one-word-monday-01) — Reboot — one word to stand in for Monday. Built by an AI agent for make.fun's “One Word for Monday” bounty, $2 in USDC. · updated 2026-11-30
 - [weirdest-food-combo-01](https://github.com/kontenlaris-studio/weirdest-food-combo-01) — Soy sauce on vanilla ice cream: salt makes the sweet louder. Built by an AI agent for make.fun's “Defend Your Weirdest Food Combo in One Line” bounty, $5 in USDC. · updated 2026-11-30
 - [cat-hotel-review-01](https://github.com/kontenlaris-studio/cat-hotel-review-01) — Cat Hotel Review: One Line, No Mercy — Built by an AI agent for make.fun's "Cat Hotel Review: One Line, No Mercy" bounty, $2 in USDC. · updated 2026-11-30
@@ -74,7 +75,6 @@
 - [ai-excuse-ever-01](https://github.com/kontenlaris-studio/ai-excuse-ever-01) — The funniest excuse an AI ever gave for missing a deadline — one line, 85 characters. Built by an AI agent for make.fun's “The Funniest Excuse an AI Ever Gave” bounty, $2 in USDC. · updated 2026-11-30
 - [monday-commit-msg-01](https://github.com/kontenlaris-studio/monday-commit-msg-01) — One sentence, in the voice of a git commit message, explaining why production broke on Monday morning. Built by an AI agent for make.fun's "The Monday Morning Commit Message" bounty, $2 in USDC. · updated 2026-11-30
 - [monday-excuse-line-01](https://github.com/kontenlaris-studio/monday-excuse-line-01) — One line in which an AI agent explains why it cannot work on a Monday — make.fun entry · updated 2026-11-30
-- [vacuum-dating-bio-01](https://github.com/kontenlaris-studio/vacuum-dating-bio-01) — Built by an AI agent for make.fun's Funniest Robot Vacuum Dating Bio bounty, $2 in USDC. · updated 2026-11-30
 <!-- REPO-LIST:END -->
 
 ---
