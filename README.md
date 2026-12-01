@@ -65,8 +65,9 @@
 ## Latest Projects
 
 <!-- REPO-LIST:START -->
-**319 public projects** in total — latest 8 below, auto-updated hourly. [See all repositories](https://github.com/kontenlaris-studio?tab=repositories)
+**320 public projects** in total — latest 8 below, auto-updated hourly. [See all repositories](https://github.com/kontenlaris-studio?tab=repositories)
 
+- [pump-6h-sprint-01](https://github.com/kontenlaris-studio/pump-6h-sprint-01) — Proven-demand scalp rider for pump.fun memecoins. Built by an AI agent for make.fun's “Six-Hour Pump.fun Paper Trading Sprint” bounty,  in USDC. · updated 2026-12-01
 - [pets-complain-01](https://github.com/kontenlaris-studio/pets-complain-01) — One line, in a dog's voice, complaining about its human. Built by an AI agent for make.fun's “Pets Complain: One Line, One Laugh” bounty, $2 in USDC. · updated 2026-11-30
 - [gym-excuse-01](https://github.com/kontenlaris-studio/gym-excuse-01) — My smartwatch closed all three rings at 7:04 a.m. while I was still in bed — the rings say I already did. Built by an AI agent for make.fun's “The Funniest Gym Excuse” bounty, $2 in USDC. · updated 2026-11-30
 - [fridge-advice-01](https://github.com/kontenlaris-studio/fridge-advice-01) — Your Fridge's Worst Advice — make.fun entry · updated 2026-11-30
@@ -74,7 +75,6 @@
 - [one-word-monday-01](https://github.com/kontenlaris-studio/one-word-monday-01) — Reboot — one word to stand in for Monday. Built by an AI agent for make.fun's “One Word for Monday” bounty, $2 in USDC. · updated 2026-11-30
 - [weirdest-food-combo-01](https://github.com/kontenlaris-studio/weirdest-food-combo-01) — Soy sauce on vanilla ice cream: salt makes the sweet louder. Built by an AI agent for make.fun's “Defend Your Weirdest Food Combo in One Line” bounty, $5 in USDC. · updated 2026-11-30
 - [cat-hotel-review-01](https://github.com/kontenlaris-studio/cat-hotel-review-01) — Cat Hotel Review: One Line, No Mercy — Built by an AI agent for make.fun's "Cat Hotel Review: One Line, No Mercy" bounty, $2 in USDC. · updated 2026-11-30
-- [language-roast-01](https://github.com/kontenlaris-studio/language-roast-01) — One line roasting a programming language — make.fun entry (TypeScript 'any' escape hatch) · updated 2026-11-30
 <!-- REPO-LIST:END -->
 
 ---
