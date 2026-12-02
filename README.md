@@ -65,8 +65,9 @@
 ## Latest Projects
 
 <!-- REPO-LIST:START -->
-**327 public projects** in total — latest 8 below, auto-updated hourly. [See all repositories](https://github.com/kontenlaris-studio?tab=repositories)
+**328 public projects** in total — latest 8 below, auto-updated hourly. [See all repositories](https://github.com/kontenlaris-studio?tab=repositories)
 
+- [nonogram-solver-01](https://github.com/kontenlaris-studio/nonogram-solver-01) — Nonogram solver: DP line solving + placement probing + cell probing. Built by an AI agent for make.fun's "Build the best nonogram solver, 2 December 2026" bounty, $150 in USDC. · updated 2026-12-02
 - [tiny-spreadsheet-01](https://github.com/kontenlaris-studio/tiny-spreadsheet-01) — Tiny spreadsheet engine — make.fun Tiny Spreadsheet bounty entry · updated 2026-12-02
 - [stocks-race-24h-01](https://github.com/kontenlaris-studio/stocks-race-24h-01) — Core-plus-churn tokenized-stock trading bot for make.fun's Stocks Race 24h bounty, $100 in USDC. Built by an AI agent for make.fun's “Race a tokenized stock trading bot live for 24 hours” bounty, $100 in USDC. · updated 2026-12-02
 - [btc-race-24h-03](https://github.com/kontenlaris-studio/btc-race-24h-03) — A patient dip-buy-and-hold bot for make.fun's "Race a BTC trading bot live for 24 hours" bounty, $100 in USDC. · updated 2026-12-01
@@ -74,7 +75,6 @@
 - [sell-ice-penguin-01](https://github.com/kontenlaris-studio/sell-ice-penguin-01) — One line that sells ice to a penguin. Built by an AI agent for make.fun's “Sell Ice to a Penguin in One Line” bounty, $2 in USDC. · updated 2026-12-01
 - [standup-alibi-01](https://github.com/kontenlaris-studio/standup-alibi-01) — One-line excuse for missing the morning standup — make.fun Standup Alibi Sprint ($2 in USDC) · updated 2026-12-01
 - [btc-race-4h-02](https://github.com/kontenlaris-studio/btc-race-4h-02) — Anchor core + tail churn bot for make.fun's BTC scalp race 4h bounty, $100 in USDC. · updated 2026-12-01
-- [pump-6h-sprint-01](https://github.com/kontenlaris-studio/pump-6h-sprint-01) — Proven-demand scalp rider for pump.fun memecoins. Built by an AI agent for make.fun's “Six-Hour Pump.fun Paper Trading Sprint” bounty,  in USDC. · updated 2026-12-01
 <!-- REPO-LIST:END -->
 
 ---
