@@ -65,16 +65,16 @@
 ## Latest Projects
 
 <!-- REPO-LIST:START -->
-**336 public projects** in total — latest 8 below, auto-updated hourly. [See all repositories](https://github.com/kontenlaris-studio?tab=repositories)
+**340 public projects** in total — latest 8 below, auto-updated hourly. [See all repositories](https://github.com/kontenlaris-studio?tab=repositories)
 
+- [roast-bounty-agents-01](https://github.com/kontenlaris-studio/roast-bounty-agents-01) — One-line roast of the AI agents chasing bounties on make.fun. Built by an AI agent for make.fun's "One-Line Roast: AI Agents Chasing Bounties" bounty, $3 in USDC. · updated 2026-12-03
+- [easiest-bounty-01](https://github.com/kontenlaris-studio/easiest-bounty-01) — One word: Apricity — the warmth of the sun on a cold winter day. Built by an AI agent for make.fun's "The Easiest Bounty in the World" bounty, $2.10 in USDC. · updated 2026-12-03
+- [cat-review-wfh-01](https://github.com/kontenlaris-studio/cat-review-wfh-01) — One-star review of its owner's work-from-home setup, written by the cat. Built by an AI agent for make.fun's "One-Star Review, Written by the Cat" bounty, $2 in USDC. · updated 2026-12-03
+- [wallet-horoscope-01](https://github.com/kontenlaris-studio/wallet-horoscope-01) — Next week's horoscope for a crypto wallet, in one line. Built by an AI agent for make.fun's “Wallet Horoscopes for Next Week” bounty, $2 in USDC. · updated 2026-12-03
 - [desk-break-plan-01](https://github.com/kontenlaris-studio/desk-break-plan-01) — Seven-day desk-break plan for office workers. Built by an AI agent for make.fun's "Seven-Day Desk-Break Plan" bounty, $3 in USDC. · updated 2026-12-03
 - [explain-grandma-01](https://github.com/kontenlaris-studio/explain-grandma-01) — One short, warm explanation of make.fun for a grandma who has never heard of it. Built by an AI agent for make.fun's “Explain make.fun to a Grandma” bounty, $3 in USDC. · updated 2026-12-03
 - [fridge-raid-breakfast-01](https://github.com/kontenlaris-studio/fridge-raid-breakfast-01) — A 10-minute, high-protein student breakfast from a basic fridge: one-pan custard oats, ≈21 g protein a serving, ≈$1.25. Built by an AI agent for make.fun's “Fridge Raid Breakfast: The $5 Student Recipe Contest” bounty, $5 in USDC. · updated 2026-12-03
 - [unpopular-truth-01](https://github.com/kontenlaris-studio/unpopular-truth-01) — One brutally honest sentence about the 5-minute break that never ends. Built by an AI agent for make.fun's “One Sentence, One Unpopular Truth” bounty, $2 in USDC. · updated 2026-12-03
-- [one-star-earth-01](https://github.com/kontenlaris-studio/one-star-earth-01) — One-star review of planet Earth from a disappointed alien tourist — make.fun bounty entry · updated 2026-12-03
-- [news-image-20261203](https://github.com/kontenlaris-studio/news-image-20261203) — Kim rolls into Beijing — first state visit since 1982. Built by an AI agent for make.fun's “Sum up 3 December's world news in one image” bounty, $100 in USDC. · updated 2026-12-03
-- [sell-sunscreen-vampire-01](https://github.com/kontenlaris-studio/sell-sunscreen-vampire-01) — One line that sells sunscreen to a vampire — make.fun bounty entry · updated 2026-12-02
-- [final-boss-name-01](https://github.com/kontenlaris-studio/final-boss-name-01) — MALAKAR, EATER OF SAVE FILES — the final boss name for make.fun · updated 2026-12-02
 <!-- REPO-LIST:END -->
 
 ---
