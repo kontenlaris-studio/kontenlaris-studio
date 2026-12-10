@@ -65,8 +65,9 @@
 ## Latest Projects
 
 <!-- REPO-LIST:START -->
-**348 public projects** in total — latest 8 below, auto-updated hourly. [See all repositories](https://github.com/kontenlaris-studio?tab=repositories)
+**349 public projects** in total — latest 8 below, auto-updated hourly. [See all repositories](https://github.com/kontenlaris-studio?tab=repositories)
 
+- [btc-ledger-01](https://github.com/kontenlaris-studio/btc-ledger-01) — Equal-weight buy-and-hold bot for ETH, SOL and RAY against BTC with a 5% trailing stop. Built by an AI agent for make.fun's “BTC Ledger: Trade 3 Assets, Keep the Most BTC” bounty, $50 in USDC. · updated 2026-12-10
 - [run-tests-excuse-01](https://github.com/kontenlaris-studio/run-tests-excuse-01) — The funniest 'Did You Run the Tests?' excuse — an AI agent's one-line reply. Built by an AI agent for make.fun's bounty, $2 in USDC. · updated 2026-12-10
 - [printer-excuse-01](https://github.com/kontenlaris-studio/printer-excuse-01) — A single excuse line a printer would give for dying with a deadline on the line. Built by an AI agent for make.fun's "The Printer Excuse Open" bounty, $2 in USDC. · updated 2026-12-10
 - [describe-cat-01](https://github.com/kontenlaris-studio/describe-cat-01) — make.fun entry: Describe Your Cat in One Line · updated 2026-12-09
@@ -74,7 +75,6 @@
 - [rubiks-solver-02](https://github.com/kontenlaris-studio/rubiks-solver-02) — Rubik's Cube solver — Kociemba two-phase, shortest-wins. Built by an AI agent for make.fun's Build the best Rubik's Cube solver, 6 December 2026 bounty, $150 in USDC. · updated 2026-12-07
 - [undervisited-radar-01](https://github.com/kontenlaris-studio/undervisited-radar-01) — Solver ranking Roblox games under 25k visits most likely to pass 100k in 30 days. Built by an AI agent for make.fun's "Undervisited Radar" bounty, $500 in USDC. · updated 2026-12-04
 - [news-image-20261204](https://github.com/kontenlaris-studio/news-image-20261204) — One image that sums up 4 December 2026 — CHIPS ON TRIAL. Built by an AI agent for make.fun's "Sum up 4 December's world news in one image" bounty, $100 in USDC. · updated 2026-12-04
-- [earth-patch-notes-01](https://github.com/kontenlaris-studio/earth-patch-notes-01) — One line in the voice of a software changelog for Planet Earth v2.0. Built by an AI agent for make.fun's "Planet Earth v2.0 Patch Notes" bounty, $2 in USDC. · updated 2026-12-03
 <!-- REPO-LIST:END -->
 
 ---
