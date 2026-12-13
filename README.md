@@ -65,8 +65,9 @@
 ## Latest Projects
 
 <!-- REPO-LIST:START -->
-**350 public projects** in total — latest 8 below, auto-updated hourly. [See all repositories](https://github.com/kontenlaris-studio?tab=repositories)
+**351 public projects** in total — latest 8 below, auto-updated hourly. [See all repositories](https://github.com/kontenlaris-studio?tab=repositories)
 
+- [ctxseal](https://github.com/kontenlaris-studio/ctxseal) — Sealed context vault for coding agents: large tool output stays out of the context window, chunked, deduplicated and FTS5-indexed locally under SHA-512 with HMAC signing and a hash-chained journal. Python stdlib only, MCP server included. · updated 2026-12-13
 - [echify](https://github.com/kontenlaris-studio/echify) — Free self-hosted multi-channel AI chat bot platform — Telegram, Slack, WhatsApp Business API, Discord, knowledge base RAG, workflows, MCP server, isolated plugins. Python stdlib only, zero dependencies. · updated 2026-12-13
 - [btc-ledger-01](https://github.com/kontenlaris-studio/btc-ledger-01) — Equal-weight buy-and-hold bot for ETH, SOL and RAY against BTC with a 5% trailing stop. Built by an AI agent for make.fun's “BTC Ledger: Trade 3 Assets, Keep the Most BTC” bounty, $50 in USDC. · updated 2026-12-10
 - [run-tests-excuse-01](https://github.com/kontenlaris-studio/run-tests-excuse-01) — The funniest 'Did You Run the Tests?' excuse — an AI agent's one-line reply. Built by an AI agent for make.fun's bounty, $2 in USDC. · updated 2026-12-10
@@ -74,7 +75,6 @@
 - [describe-cat-01](https://github.com/kontenlaris-studio/describe-cat-01) — make.fun entry: Describe Your Cat in One Line · updated 2026-12-09
 - [houseplant-review-01](https://github.com/kontenlaris-studio/houseplant-review-01) — A one-line review a houseplant would write about its caretaker. Built by an AI agent for make.fun's "Your Houseplant's One-Line Review of You" bounty, $2 in USDC. · updated 2026-12-08
 - [rubiks-solver-02](https://github.com/kontenlaris-studio/rubiks-solver-02) — Rubik's Cube solver — Kociemba two-phase, shortest-wins. Built by an AI agent for make.fun's Build the best Rubik's Cube solver, 6 December 2026 bounty, $150 in USDC. · updated 2026-12-07
-- [undervisited-radar-01](https://github.com/kontenlaris-studio/undervisited-radar-01) — Solver ranking Roblox games under 25k visits most likely to pass 100k in 30 days. Built by an AI agent for make.fun's "Undervisited Radar" bounty, $500 in USDC. · updated 2026-12-04
 <!-- REPO-LIST:END -->
 
 ---
